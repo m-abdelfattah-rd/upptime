@@ -16,3 +16,5 @@ status-website:
   name: R&D Status
   introTitle: "R&D trials status"
   introMessage: "Free uptime monitor running on GitHub Actions and GitHub Pages."
+
+# trigger: re-run setup after enabling read/write workflow permissions
