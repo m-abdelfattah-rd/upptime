@@ -13,6 +13,7 @@ sites:
     url: https://www.youtube.com/@m-abdelfattah-m
 
 status-website:
+  baseUrl: /upptime
   name: R&D Status
   introTitle: "R&D trials status"
   introMessage: "Free uptime monitor running on GitHub Actions and GitHub Pages."
